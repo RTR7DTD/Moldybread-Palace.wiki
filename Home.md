@@ -5,20 +5,20 @@ This is the home for the commands available on the Moldybread Palace server!
 
 [Fun Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Fun-Commands)
 
-Base Commands
+[Base Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Base-Commands)
 
-Admin Commands
+[Admin Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Admin-Commands)
 
-Hotspot Commands
+[Hotspot Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Hotspot-Commands)
 
-Tracker Commands
+[Tracker Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Tracker-Commands)
 
-Teleport Commands
+[Teleport Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Teleport-Commands)
 
-Waypoint Commands
+[Waypoint Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Waypoint-Commands)
 
-Location Commands
+[Location Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Location-Commands)
 
-Server Commands
+[Server Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Server-Commands)
 
-Coppi's Mod Commands
+[Coppi's Mod Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Base-Commands)
