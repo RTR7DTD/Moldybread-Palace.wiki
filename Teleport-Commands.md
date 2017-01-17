@@ -25,6 +25,20 @@ Set a price for all private teleporting (excludes public locations).  Players mu
 # Teleport In-Game Only:
 
 ***
+### `!tele <player name>`
+### `!tele <X coord> <Y coord> <Z coord>`
+Teleport to a player or coordinates
+
+### `!show (or hide) teleports`
+If bot commands are hidden from chat, you can have the bot announce whenever a player teleports to a location (except !home).
+### `!allow flying` NEVER USE THIS-Web
+This disables the bot's hacker teleport detection.  You would want to do this if you allow creative mode or at least allow players to fly.
+### `!disallow flying`
+This enables the bot's hacker teleport detection.
+### `!disable teleporting`
+Set this if you do not want your players using teleport commands. Admins can still teleport.
+### `!enable teleporting`
+Set this if you want your players using teleport commands.  This is the default.
 
 ### `!fetch <player>`
 Move a player to your current location.
@@ -40,5 +54,3 @@ List the teleports.  Players can only see public teleports.
 Create a teleport starting at your location or move an existing teleport's start to you.
 ### `!tele <name> end`
 Complete a teleport ending at your location or move an existing teleport's end to you.
-### `!tele <player name>`
-!tele <X coord> <Y coord> <Z coord>
