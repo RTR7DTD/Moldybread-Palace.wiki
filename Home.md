@@ -21,4 +21,4 @@ This is the home for the commands available on the Moldybread Palace server!
 
 [Server Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Server-Commands)
 
-[Coppi's Mod Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Base-Commands)
+[Coppi's Mod Commands](https://github.com/RTR7DTD/Moldybread-Palace/wiki/Coppi's-Mod-Commands)
